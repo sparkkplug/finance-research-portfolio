@@ -13,7 +13,7 @@ A curated portfolio of real-world trade post-mortems, contrarian market-cycle st
 | # | Project | Asset Class | Key Highlights | Status |
 | :---: | :--- | :--- | :--- | :---: |
 | **01** | [**Ahead of the Crowd: 2023–2026 Silver Rally (`SILVERBEES`)**](./projects/01-silver-rally-2026) | Commodities / NSE ETF | **17 tranches** • **+241.36% ROI (3.41x)** • **121.38% XIRR** • **₹298 Peak Exit** • **-54.3% Crash Avoided** | ✅ Complete |
-| **02** | [**Upcoming Finance Research Study**](./projects/02-upcoming-project) | Equities / Macro / Systems | *Add your next trade analysis or strategy here* | 🚧 Planned |
+| **02** | [**Upcoming Finance Research Study**](./projects/02-upcoming-project) | Equities / Macro / Systems | *Upcoming* | 🚧 Planned |
 
 ---
 
